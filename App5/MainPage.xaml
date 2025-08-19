@@ -1,0 +1,41 @@
+﻿<Page
+    x:Class="App5.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:App5"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="Transparent">
+
+    <Grid Background="Transparent">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Text will size to content -->
+            <RowDefinition Height="*"/>
+            <!-- Image fills remaining space -->
+        </Grid.RowDefinitions>
+
+        <!-- Text at top, centered -->
+        <TextBox 
+            Grid.Row="0"
+            HorizontalAlignment="Center" 
+            TextWrapping="Wrap" 
+            Text="Press Win + G to open Game Bar. Select Crosshair and pin widget. Press Ctrl + Alt + N to center crosshair."
+            Width="350"
+            Margin="10"
+            IsReadOnly="True"
+            BorderThickness="0"
+            Background="Transparent"
+            VerticalAlignment="Top"/>
+
+        <!-- Image below text -->
+        <Image 
+            Grid.Row="1"
+            Source="Assets/info.png" 
+            Stretch="Uniform"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Top"
+            Margin="0,10,0,0"/>
+    </Grid>
+</Page>
